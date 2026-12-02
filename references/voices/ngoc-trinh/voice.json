@@ -92,11 +92,15 @@
     "longest_pause": 0.35
   },
   "name": "Ngọc Trinh",
-  "updated": "2026-11-19T10:39:09",
+  "updated": "2026-12-02T16:29:34",
   "sample_retries": 0,
   "samples_model": "2b0c8028998533972e77359cce56b8bf1c5d6d4a",
   "gender": "female",
   "style": "Clear, stern, cool",
   "fits": "Cool, composed or stern women; ice queens; senior sisters; strict teachers; authority figures",
-  "approved": "2026-11-19T10:39:09"
+  "approved": "2026-11-19T10:39:09",
+  "notes": [
+    "2026-12-02: quzhen_v1 (Khúc Trinh): ~110 direction tags incl. heat scenes, no sound tags, 0 fallbacks, no silence >2.5s. Cool/stern voice; check teasing warmth by ear.",
+    "2026-12-02: quzhen_v2 (Khúc Trinh): ~310 direction tags incl. long heat scenes with crying/stop-command crescendo, 0 fallbacks, no silence >2.5s."
+  ]
 }

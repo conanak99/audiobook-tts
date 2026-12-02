@@ -92,7 +92,7 @@
     "longest_pause": 0.42
   },
   "name": "Tam-nee",
-  "updated": "2026-11-18T14:29:00",
+  "updated": "2026-12-02T17:23:25",
   "sample_retries": 3,
   "samples_model": "2b0c8028998533972e77359cce56b8bf1c5d6d4a",
   "gender": "female",
@@ -102,6 +102,7 @@
   "approved": "2026-11-17T21:27:23",
   "notes": [
     "2026-11-17: Samples: 3 retries, all on the intimate/sultry tagged line; prefer lighter tags in books.",
-    "2026-11-18: 2026-11-18: bà Hồ, the night-shift convenience-store auntie in Mị Mị v6 (19 lines, tags like [gruff, kind], [blunt, matter-of-fact]): 0 rejected takes. Fits mature, plain-spoken older women, not only flirty onee-sama roles."
+    "2026-11-18: 2026-11-18: bà Hồ, the night-shift convenience-store auntie in Mị Mị v6 (19 lines, tags like [gruff, kind], [blunt, matter-of-fact]): 0 rejected takes. Fits mature, plain-spoken older women, not only flirty onee-sama roles.",
+    "2026-12-02: quzhen_v5 (Vinh Điệp, fallback for ngoc-trinh): theatrical/brisk tags, 0 fallbacks."
   ]
 }

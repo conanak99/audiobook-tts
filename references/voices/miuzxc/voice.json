@@ -92,11 +92,14 @@
     "longest_pause": 0.36
   },
   "name": "Miuzxc",
-  "updated": "2026-11-19T10:39:09",
+  "updated": "2026-12-02T17:23:25",
   "sample_retries": 0,
   "samples_model": "2b0c8028998533972e77359cce56b8bf1c5d6d4a",
   "gender": "female",
   "style": "Young, teasing, whiny, impatient",
   "fits": "Young, spoiled or impatient girls; teasing little sisters; playful, whiny love interests; cheeky assistants",
-  "approved": "2026-11-19T10:39:09"
+  "approved": "2026-11-19T10:39:09",
+  "notes": [
+    "2026-12-02: quzhen_v3 (Triệu Linh Tê): 25 brisk/wry direction tags, 0 fallbacks."
+  ]
 }

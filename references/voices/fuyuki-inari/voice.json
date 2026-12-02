@@ -60,7 +60,7 @@
     "longest_pause": 0.49
   },
   "name": "Fuyuki Inari",
-  "updated": "2026-11-18T14:29:00",
+  "updated": "2026-12-02T16:02:40",
   "sample_retries": 0,
   "gender": "female",
   "style": "Calm, a bit sassy",
@@ -70,7 +70,8 @@
   "approved": "2026-11-16T22:27:39",
   "notes": [
     "2026-11-16: new actor (2026-11-16), 2 references from fuyuki-inari-actor.ogg; first multi-reference voice; sample 2 runs slower (8.8 s)",
-    "2026-11-18: 2026-11-18: used for minor women: Hỏa Linh and Cơ Hồng Loa in Mị Mị v4, and in v6 Dì Phương, an exercising auntie and a livestreamer (4 lines). A good shared 'third woman' voice when the 3-female-voice limit is reached; keep the characters it plays out of the same scene."
+    "2026-11-18: 2026-11-18: used for minor women: Hỏa Linh and Cơ Hồng Loa in Mị Mị v4, and in v6 Dì Phương, an exercising auntie and a livestreamer (4 lines). A good shared 'third woman' voice when the 3-female-voice limit is reached; keep the characters it plays out of the same scene.",
+    "2026-12-02: quzhen_v1 (Bạch Thanh Thanh): light flustered/brisk tags, 0 fallbacks."
   ],
   "samples_model": "2b0c8028998533972e77359cce56b8bf1c5d6d4a"
 }
