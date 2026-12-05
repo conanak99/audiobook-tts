@@ -53,7 +53,17 @@ L291: door-knock-soft at=end clear    # plays alone; L293 waits for it
 - **Before a line, not after it.** A sound the line reacts to ("Tự dưng anh làm gì thế…" after a kiss) starts just before it: `at=-0.6`. A one-shot never starts before 0 in its chapter.
 - **No voices in the library.** Moans, panting and groans come from the Drama-3 voice tags (`[moans]`, `[pants]` …), not from sound effects; the men in a voice drama stay silent. Don't add vocal sounds to the library.
 - **Cum and squirts.** `cum-spurt` only when it lands outside ("bắn ra", on skin or sheets), not for "bắn vào trong". `squirt-splash` (short), `squirt-gush` (strong, "phụt ra") and `squirt-drip` (a quiet loop after) cover squirting; each has several takes.
-- See what's available: `python3 -m viettts sfx list [--category body]`. Ids are in `references/sfx/library.json`, by category: `bed`, `undress`, `body`, `props`, `scene`.
+- See what's available with the compact overview, **not** by opening `references/sfx/library.json` (it is the source of truth, big file >100 KB):
+
+  ```sh
+  python3 .opencode/skills/sfx/scripts/library_summary.py                       # counts + one short line per sound
+  python3 .opencode/skills/sfx/scripts/library_summary.py --ids                 # ids only, by category
+  python3 .opencode/skills/sfx/scripts/library_summary.py --category scene --kind loop
+  python3 .opencode/skills/sfx/scripts/library_summary.py --search bell         # id or prompt contains the text
+  python3 .opencode/skills/sfx/scripts/library_summary.py --problems            # unrendered or weak takes only
+  ```
+
+  Categories: `bed`, `undress`, `body`, `props`, `scene`, `combat`, `magic`. Loops always have 3 takes of 10 / 6 / 15 s and one-shots 3 takes of 2 s (3 s for a few), so the overview doesn't repeat lengths; it flags only the exceptions. `python3 -m viettts sfx list` shows the same with full prompts and render state.
 
 ## 3. Missing sounds
 
@@ -89,7 +99,7 @@ When the cues need sounds the library lacks, go in this order:
 
    One-time sounds want 1 take, so they have nothing left to render.
 
-If a new sound sounds wrong when the user listens: reword its prompt in `references/sfx/library.json` or try new seeds (`sfx generate <id> --force --takes 1 --seeds 3,4,5`), then remix. A sound can still change status later: `python3 -m viettts sfx takes <id> 3` moves a one-time sound into the library (run `generate` for its new takes), and `sfx takes <id> 1` makes a library sound one-time.
+If a new sound sounds wrong when the user listens: reword its prompt (edit that sound's `prompt` in `references/sfx/library.json`, or `sfx remove` and `sfx add` it again) or try new seeds (`sfx generate <id> --force --takes 1 --seeds 3,4,5`), then remix. A sound can still change status later: `python3 -m viettts sfx takes <id> 3` moves a one-time sound into the library (run `generate` for its new takes), and `sfx takes <id> 1` makes a library sound one-time.
 
 Other commands:
 

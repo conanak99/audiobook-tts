@@ -149,6 +149,7 @@ L14: [playful, mock-scolding] Mặt trời lên cao rồi mà huynh còn ngồi 
 - **The MC** is one person with the narration (VieNeu Thiện Minh), so keep his directions in the narrator's register: short, calm and consistent with his personality (`[dry, deadpan]`, `[low, firm]`, `[quiet, warm]`). He usually needs fewer and lighter tags than the heroine, and no sounds unless the prose has them.
 - **Only add tags.** Never change a word or punctuation mark. When in doubt, leave the line plain: a wrong tag sounds worse than none.
 - Directions are short English (1–5 words, at most 60 characters). Use sounds only where the story implies them, and paired tags only around a few words, never nested.
+- **Sex scenes need sounds, not only directions.** Before a build, run `python3 .opencode/skills/audiobook/scripts/heat_sounds.py <script.txt>`: it reports what share of the heroine's heat lines carry a sound (`[moans]`, `[whimpers]`, `[gasps]`, `[pants]`) and exits 1 below 30%. Add `--apply` to fill the gaps from the narration around each line, then run `check`. `references/enhance.md` ("Intimate and spicy scenes") has the rules.
 - Go through chapter 1 before the pilot, and the remaining chapters before the full volume (step 7), a chapter or two at a time.
 - Validate after every round of edits:
   ```sh

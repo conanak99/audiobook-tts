@@ -91,6 +91,15 @@ L231: [drowsy, content] Ở lại với muội thêm chút nữa nhé.
 ```
 
 - **The heat lives in the directions**: `[breathless]`, `[husky]`, `[sultry]`, `[trembling]`. Use `<soft>`, `<slow>` and `<whisper>` on the few words that should land closest.
+- **Check the sex scenes for sounds before every build.** Directions alone leave a sex scene dry: the narrator says `nàng rên rỉ` or `thở hổn hển`, and her voice must make the sound too. huaiqing_v1–v6 were first built with directions only, and the voice track felt dry next to the SFX layer. About two thirds of her heat lines (breathless, begging, pleading, tearful, dazed, overwhelmed …) should carry one sound, chosen from the narration after the line (`rên` → `[moans]`/`[soft moan]`, `nức nở`, `van nài` → `[whimpers]`, `thở hổn hển`, `hít gấp` → `[gasps]`, `thở dốc`, dazed → `[pants]`). Run the script, which reports the share and can fill the gaps:
+
+  ```sh
+  python3 .opencode/skills/audiobook/scripts/heat_sounds.py <script.txt>           # report; exit 1 below 30%
+  python3 .opencode/skills/audiobook/scripts/heat_sounds.py <script.txt> --apply   # then: python3 -m viettts audiobook check <script.txt>
+  ```
+
+  `--apply` adds at most one sound per line, skips 30% of the heat lines on purpose, never touches the men or the narrator and saves the old file as `enhance.before-sounds.txt`. Skim the result and remove a sound that lands on the wrong word. Read the pilot chapter with a sex scene before the full build.
+- **Entries match by words, not by line number.** An entry still resolves after `apply-review` inserts `@speaker` lines and shifts the script, so a stale `L<n>` is harmless; rewrite numbers from the current `script.txt` only when you generate entries from a script dump.
 - **Sounds sparingly.** Write `[soft moan]`, `[gasps]`, `[whimpers]` or `[pants]` only where the prose has the sound, one or two per line. A string of sounds sounds fake, makes a take longer, and is the most likely to hit the frame cap. If a tagged chunk keeps failing, the build reads it plain; check `build.log`.
 - **Breathy takes and pauses.** Breathy deliveries can leave long silences. The worker retries takes with a pause over 1.5 s and shortens long pauses, so don't add `[pause]` here; `…` in the text already slows her down.
 - **Narration stays with the narrator.** In mixed mode, only her spoken lines are Drama-3. Don't wrap a whole line in a paired tag: give it a direction, then wrap a few words.

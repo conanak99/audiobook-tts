@@ -1431,6 +1431,42 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "sword-unsheath",
+   "category": "combat",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A steel sword drawn from a leather scabbard, a sharp metallic slide and ring, close up.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "combat/sword-unsheath.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.0,
+     "active": 0.43,
+     "passed_gate": true
+    },
+    {
+     "file": "combat/sword-unsheath-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -0.0,
+     "active": 0.24,
+     "passed_gate": true
+    },
+    {
+     "file": "combat/sword-unsheath-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -3.4,
+     "active": 0.21,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "angel-appear",
    "category": "magic",
    "kind": "oneshot",
@@ -1444,6 +1480,42 @@
      "seed": 0,
      "raw_peak_db": -3.2,
      "active": 0.63,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "lightning-strike-crack",
+   "category": "magic",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A huge crack of lightning striking close by followed by a deep rolling thunder boom, no rain, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "magic/lightning-strike-crack.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.99,
+     "passed_gate": true
+    },
+    {
+     "file": "magic/lightning-strike-crack-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": 0.0,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "magic/lightning-strike-crack-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": 0.0,
+     "active": 0.99,
      "passed_gate": true
     }
    ],
@@ -1511,6 +1583,78 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "qi-breakthrough-surge",
+   "category": "magic",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A powerful surge of magical energy, a rising whoosh swelling into a shimmering bright burst, fantasy, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "magic/qi-breakthrough-surge.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": -2.9,
+     "active": 0.91,
+     "passed_gate": true
+    },
+    {
+     "file": "magic/qi-breakthrough-surge-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -0.0,
+     "active": 0.93,
+     "passed_gate": true
+    },
+    {
+     "file": "magic/qi-breakthrough-surge-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": -0.6,
+     "active": 0.91,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "thunder-tribulation-rumble",
+   "category": "magic",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Ominous heavy thunder rolling slowly across a dark stormy sky with distant low rumbles and a faint crackle of electricity, no rain, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "magic/thunder-tribulation-rumble.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -0.2,
+     "active": 0.98,
+     "passed_gate": true
+    },
+    {
+     "file": "magic/thunder-tribulation-rumble-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -0.2,
+     "active": 0.99,
+     "passed_gate": true
+    },
+    {
+     "file": "magic/thunder-tribulation-rumble-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -0.3,
+     "active": 0.91,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "basin-towel-wring",
    "category": "props",
    "kind": "oneshot",
@@ -1540,6 +1684,42 @@
      "seed": 2,
      "raw_peak_db": -12.2,
      "active": 0.33,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "bell-jingle-rhythm",
+   "category": "props",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A small silver bell on a collar jingling rhythmically with every movement, light bright tinkling in a steady rhythm, close up, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/bell-jingle-rhythm.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -7.3,
+     "active": 0.79,
+     "passed_gate": true
+    },
+    {
+     "file": "props/bell-jingle-rhythm-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -8.0,
+     "active": 0.76,
+     "passed_gate": true
+    },
+    {
+     "file": "props/bell-jingle-rhythm-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -0.1,
+     "active": 0.6,
      "passed_gate": true
     }
    ],
@@ -1619,6 +1799,78 @@
    "takes": 3
   },
   {
+   "id": "chopsticks-bowl-clink",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "Wooden chopsticks tapping and clinking on a ceramic rice bowl, a few light taps, close up.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/chopsticks-bowl-clink.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.0,
+     "active": 0.15,
+     "passed_gate": true
+    },
+    {
+     "file": "props/chopsticks-bowl-clink-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -0.0,
+     "active": 0.18,
+     "passed_gate": true
+    },
+    {
+     "file": "props/chopsticks-bowl-clink-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -1.0,
+     "active": 0.17,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "coin-pouch-clink",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A small pouch of coins and stones tossed and clinking in a hand, metallic jingle, close up.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/coin-pouch-clink.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.1,
+     "active": 0.4,
+     "passed_gate": true
+    },
+    {
+     "file": "props/coin-pouch-clink-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -0.1,
+     "active": 0.62,
+     "passed_gate": true
+    },
+    {
+     "file": "props/coin-pouch-clink-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -0.3,
+     "active": 0.65,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "condom-wrapper",
    "category": "props",
    "kind": "oneshot",
@@ -1653,6 +1905,78 @@
     }
    ],
    "takes": 3
+  },
+  {
+   "id": "fan-snap-open",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A paper folding fan snapped open with a quick crisp flick, close up.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/fan-snap-open.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -19.1,
+     "active": 0.24,
+     "passed_gate": true
+    },
+    {
+     "file": "props/fan-snap-open-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -0.1,
+     "active": 0.18,
+     "passed_gate": true
+    },
+    {
+     "file": "props/fan-snap-open-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -5.5,
+     "active": 0.31,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "gong-strike",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A large bronze gong struck hard once, a loud metallic crash that rings out and slowly fades.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/gong-strike.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.79,
+     "passed_gate": true
+    },
+    {
+     "file": "props/gong-strike-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": 0.0,
+     "active": 0.81,
+     "passed_gate": true
+    },
+    {
+     "file": "props/gong-strike-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": -1.1,
+     "active": 0.65,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
    "id": "handcuffs-clink",
@@ -1691,6 +2015,114 @@
    "takes": 3
   },
   {
+   "id": "ink-brush-writing",
+   "category": "props",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A soft calligraphy brush gliding and scratching slowly on paper, quiet brushstrokes, close up, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/ink-brush-writing.wav",
+     "seconds": 10.0,
+     "seed": 1,
+     "raw_peak_db": -29.4,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "props/ink-brush-writing-2.wav",
+     "seconds": 6.0,
+     "seed": 4,
+     "raw_peak_db": -29.4,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "props/ink-brush-writing-3.wav",
+     "seconds": 15.0,
+     "seed": 5,
+     "raw_peak_db": -28.0,
+     "active": 0.93,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "jade-charm-clink",
+   "category": "props",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Tiny jade leaf charms clinking softly against small silver hoops in a light irregular rhythm with each body movement, delicate glassy tinkle, very close up, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/jade-charm-clink.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -10.3,
+     "active": 0.39,
+     "passed_gate": true
+    },
+    {
+     "file": "props/jade-charm-clink-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -10.5,
+     "active": 0.57,
+     "passed_gate": true
+    },
+    {
+     "file": "props/jade-charm-clink-3.wav",
+     "seconds": 15.0,
+     "seed": 3,
+     "raw_peak_db": -10.7,
+     "active": 0.46,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "ladle-ceiling-clang",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A single flat metallic clang of an iron ladle struck hard against a wooden ceiling from below, dull and short, muffled by the boards, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/ladle-ceiling-clang.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.13,
+     "passed_gate": true
+    },
+    {
+     "file": "props/ladle-ceiling-clang-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -3.5,
+     "active": 0.18,
+     "passed_gate": true
+    },
+    {
+     "file": "props/ladle-ceiling-clang-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -0.0,
+     "active": 0.07,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "message-notification",
    "category": "props",
    "kind": "oneshot",
@@ -1725,6 +2157,42 @@
     }
    ],
    "takes": 3
+  },
+  {
+   "id": "paper-scroll-rustle",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A paper scroll being unrolled and a sheet of parchment rustling, dry paper crackle, close up.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/paper-scroll-rustle.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -14.4,
+     "active": 0.56,
+     "passed_gate": true
+    },
+    {
+     "file": "props/paper-scroll-rustle-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -13.6,
+     "active": 0.62,
+     "passed_gate": true
+    },
+    {
+     "file": "props/paper-scroll-rustle-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -11.0,
+     "active": 0.55,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
    "id": "phone-buzz-nightstand",
@@ -1799,6 +2267,42 @@
    "takes": 3
   },
   {
+   "id": "recording-crystal-on",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A glowing magical recording crystal being activated, a soft rising chime and a faint electric hum, fantasy.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/recording-crystal-on.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -3.0,
+     "active": 0.56,
+     "passed_gate": true
+    },
+    {
+     "file": "props/recording-crystal-on-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -2.5,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "props/recording-crystal-on-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -12.9,
+     "active": 0.75,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "rope-tie-strain",
    "category": "props",
    "kind": "oneshot",
@@ -1829,6 +2333,114 @@
      "raw_peak_db": -12.6,
      "active": 0.57,
      "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "silk-cord-bind",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A smooth silk cord being pulled tight and knotted around a body, slick fabric friction and a soft creak, close up.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/silk-cord-bind.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -33.7,
+     "active": 0.56,
+     "passed_gate": false
+    },
+    {
+     "file": "props/silk-cord-bind-2.wav",
+     "seconds": 2.0,
+     "seed": 3,
+     "raw_peak_db": -27.1,
+     "active": 0.29,
+     "passed_gate": true
+    },
+    {
+     "file": "props/silk-cord-bind-3.wav",
+     "seconds": 3.0,
+     "seed": 6,
+     "raw_peak_db": -32.7,
+     "active": 0.79,
+     "passed_gate": false
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "silver-bell-jingle",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A small silver bell on a collar jingling softly with a few light tinkling rings, close up, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/silver-bell-jingle.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -22.9,
+     "active": 0.49,
+     "passed_gate": true
+    },
+    {
+     "file": "props/silver-bell-jingle-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -22.6,
+     "active": 0.52,
+     "passed_gate": true
+    },
+    {
+     "file": "props/silver-bell-jingle-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -3.7,
+     "active": 0.89,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "tattoo-needle-tap",
+   "category": "props",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A fine needle rapidly tapping and pricking skin, soft rhythmic light clicking, very close up, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/tattoo-needle-tap.wav",
+     "seconds": 10.0,
+     "seed": 1,
+     "raw_peak_db": -15.8,
+     "active": 0.02,
+     "passed_gate": false
+    },
+    {
+     "file": "props/tattoo-needle-tap-2.wav",
+     "seconds": 6.0,
+     "seed": 3,
+     "raw_peak_db": -16.1,
+     "active": 0.05,
+     "passed_gate": false
+    },
+    {
+     "file": "props/tattoo-needle-tap-3.wav",
+     "seconds": 15.0,
+     "seed": 6,
+     "raw_peak_db": -19.5,
+     "active": 0.05,
+     "passed_gate": false
     }
    ],
    "steps": 50,
@@ -1871,6 +2483,42 @@
    "takes": 3
   },
   {
+   "id": "tea-pour",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "Hot tea poured from a ceramic teapot into a cup, a gentle trickle of liquid, close up.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/tea-pour.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": -13.0,
+     "active": 0.4,
+     "passed_gate": true
+    },
+    {
+     "file": "props/tea-pour-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -12.0,
+     "active": 0.9,
+     "passed_gate": true
+    },
+    {
+     "file": "props/tea-pour-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": -9.3,
+     "active": 0.48,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "tea-sip",
    "category": "props",
    "kind": "oneshot",
@@ -1905,6 +2553,42 @@
     }
    ],
    "takes": 3
+  },
+  {
+   "id": "temple-bell-strike",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A deep bronze temple bell struck once, a resonant ring that slowly fades, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/temple-bell-strike.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": -0.8,
+     "active": 0.99,
+     "passed_gate": true
+    },
+    {
+     "file": "props/temple-bell-strike-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -0.0,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "props/temple-bell-strike-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": -3.4,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
    "id": "vibrator-click-on",
@@ -2015,6 +2699,258 @@
    "takes": 3
   },
   {
+   "id": "water-splash-fall",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A person slipping off a stone step and falling into a warm bathing pool, a heavy splash with water sloshing and dripping, echoing bathhouse, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/water-splash-fall.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.0,
+     "active": 0.49,
+     "passed_gate": true
+    },
+    {
+     "file": "props/water-splash-fall-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": 0.0,
+     "active": 0.87,
+     "passed_gate": true
+    },
+    {
+     "file": "props/water-splash-fall-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -2.0,
+     "active": 0.45,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "bamboo-grove-wind",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Wind swaying through a bamboo grove, bamboo stalks clacking softly and leaves rustling, calm, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/bamboo-grove-wind.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -11.7,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/bamboo-grove-wind-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -9.7,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/bamboo-grove-wind-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -5.4,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "bath-water-lap",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Water lapping and dripping softly in a large stone bathing pool inside a quiet echoing bathhouse, steam and drips, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/bath-water-lap.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -9.5,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/bath-water-lap-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -25.4,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/bath-water-lap-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -9.5,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "cart-wheels-road",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A wooden cart pulled by a donkey along a dirt road, wheels creaking and hooves clopping slowly, countryside, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/cart-wheels-road.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -8.6,
+     "active": 0.95,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/cart-wheels-road-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -8.1,
+     "active": 0.94,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/cart-wheels-road-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -3.5,
+     "active": 0.68,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "cleaver-chop-veg",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A heavy kitchen cleaver chopping vegetables on a wooden board in a steady quick rhythm, close up, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/cleaver-chop-veg.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -11.9,
+     "active": 0.33,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/cleaver-chop-veg-2.wav",
+     "seconds": 6.0,
+     "seed": 2,
+     "raw_peak_db": -3.0,
+     "active": 0.16,
+     "passed_gate": false
+    },
+    {
+     "file": "scene/cleaver-chop-veg-3.wav",
+     "seconds": 15.0,
+     "seed": 5,
+     "raw_peak_db": 0.0,
+     "active": 0.26,
+     "passed_gate": false
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "crowd-cheer-clap",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A large crowd cheering and applauding warmly at a wedding ceremony outdoors, whoops and clapping, no clear words, no music.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/crowd-cheer-clap.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.99,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/crowd-cheer-clap-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": 0.0,
+     "active": 0.99,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/crowd-cheer-clap-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": 0.0,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "crowd-murmur-outdoor",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A crowd of several hundred people murmuring and shuffling outdoors on a stone plaza, no clear words, no music.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/crowd-murmur-outdoor.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -5.5,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/crowd-murmur-outdoor-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -8.4,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/crowd-murmur-outdoor-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -7.8,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "dojo-practice",
    "category": "scene",
    "kind": "loop",
@@ -2028,6 +2964,42 @@
      "seed": 0,
      "raw_peak_db": -0.0,
      "active": 0.53,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "donkey-bray",
+   "category": "scene",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A donkey braying loudly once in the countryside, a long hee-haw.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/donkey-bray.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.99,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/donkey-bray-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": 0.0,
+     "active": 0.98,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/donkey-bray-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": -0.2,
+     "active": 0.91,
      "passed_gate": true
     }
    ],
@@ -2179,6 +3151,78 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "fire-crackle-hearth",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A wood fire crackling in a stone hearth, soft pops and embers, calm, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/fire-crackle-hearth.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -2.0,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/fire-crackle-hearth-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -8.8,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/fire-crackle-hearth-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -0.0,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "firecrackers-string",
+   "category": "scene",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A long string of firecrackers popping and crackling rapidly in the open air, festive, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/firecrackers-string.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": -0.3,
+     "active": 0.27,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/firecrackers-string-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": 0.0,
+     "active": 0.82,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/firecrackers-string-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": -2.6,
+     "active": 0.97,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "footsteps-hallway",
    "category": "scene",
    "kind": "loop",
@@ -2215,6 +3259,42 @@
    "takes": 3
   },
   {
+   "id": "footsteps-snow-crunch",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Slow footsteps crunching through fresh snow on a stone path, quiet winter, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/footsteps-snow-crunch.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -10.3,
+     "active": 0.99,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/footsteps-snow-crunch-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -10.1,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/footsteps-snow-crunch-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -0.2,
+     "active": 0.86,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "forest-path-day",
    "category": "scene",
    "kind": "loop",
@@ -2244,6 +3324,42 @@
      "seed": 2,
      "raw_peak_db": -5.1,
      "active": 0.99,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "harbor-seagulls-waves",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A small fishing harbor with gentle waves lapping against wooden boats and seagulls calling, no voices, no music.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/harbor-seagulls-waves.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -17.7,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/harbor-seagulls-waves-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -15.5,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/harbor-seagulls-waves-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -11.3,
+     "active": 1.0,
      "passed_gate": true
     }
    ],
@@ -2287,6 +3403,114 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "kitchen-wok-sizzle",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A busy traditional Chinese kitchen, a wok sizzling and flames roaring under it, a spatula scraping, no voices.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/kitchen-wok-sizzle.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -0.0,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/kitchen-wok-sizzle-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -0.0,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/kitchen-wok-sizzle-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": 0.0,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "mop-floor-swish",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A wet mop swishing slowly along a wooden floor in a corridor, a bucket sloshing now and then, quiet night, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/mop-floor-swish.wav",
+     "seconds": 10.0,
+     "seed": 1,
+     "raw_peak_db": -18.2,
+     "active": 0.98,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/mop-floor-swish-2.wav",
+     "seconds": 6.0,
+     "seed": 2,
+     "raw_peak_db": -28.8,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/mop-floor-swish-3.wav",
+     "seconds": 15.0,
+     "seed": 5,
+     "raw_peak_db": -24.5,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "mountain-wind-cliff",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A strong steady wind whistling at the edge of a high cliff over the sea, distant and airy, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/mountain-wind-cliff.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -2.9,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/mountain-wind-cliff-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -0.6,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/mountain-wind-cliff-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -4.8,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "night-garden-crickets",
    "category": "scene",
    "kind": "loop",
@@ -2308,6 +3532,42 @@
      "seed": 2,
      "raw_peak_db": -28.5,
      "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "noodle-pull-slap",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Fresh dough noodles being swung, stretched and slapped on a floured wooden counter in a steady rhythm, close up, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/noodle-pull-slap.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -13.7,
+     "active": 0.44,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/noodle-pull-slap-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -8.2,
+     "active": 0.39,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/noodle-pull-slap-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -1.7,
+     "active": 0.49,
      "passed_gate": true
     }
    ],
@@ -2459,6 +3719,42 @@
    "takes": 3
   },
   {
+   "id": "snow-wind-soft",
+   "category": "scene",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A soft winter wind blowing over snow outside a wooden mountain hall, quiet and still with faint gusts, no voice.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/snow-wind-soft.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -18.3,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/snow-wind-soft-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -16.2,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/snow-wind-soft-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -10.5,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "station-plaza",
    "category": "scene",
    "kind": "loop",
@@ -2493,6 +3789,42 @@
     }
    ],
    "takes": 3
+  },
+  {
+   "id": "steamer-lid-hiss",
+   "category": "scene",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A bamboo steamer lid lifted off with a burst of hissing steam, close up.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "scene/steamer-lid-hiss.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -1.2,
+     "active": 0.49,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/steamer-lid-hiss-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -1.4,
+     "active": 0.92,
+     "passed_gate": true
+    },
+    {
+     "file": "scene/steamer-lid-hiss-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -5.2,
+     "active": 0.85,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
    "id": "veranda-evening-cicadas",

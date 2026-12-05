@@ -92,7 +92,7 @@
     "longest_pause": 0.36
   },
   "name": "Miuzxc",
-  "updated": "2026-12-02T17:23:25",
+  "updated": "2026-12-02T22:12:39",
   "sample_retries": 0,
   "samples_model": "2b0c8028998533972e77359cce56b8bf1c5d6d4a",
   "gender": "female",
@@ -100,6 +100,9 @@
   "fits": "Young, spoiled or impatient girls; teasing little sisters; playful, whiny love interests; cheeky assistants",
   "approved": "2026-11-19T10:39:09",
   "notes": [
-    "2026-12-02: quzhen_v3 (Triệu Linh Tê): 25 brisk/wry direction tags, 0 fallbacks."
+    "2026-12-02: quzhen_v3 (Triệu Linh Tê): 25 brisk/wry direction tags, 0 fallbacks.",
+    "2026-12-02: lingxi_v1: voiced Triệu Linh Tê with short delivery cues (dry, teasing, hushed, and firm). User approved the Chapter 1 and 4 pilots. Full 11-chapter build had zero Drama-3 fallbacks or silence gaps over 2.5 seconds.",
+    "2026-12-02: Triệu Linh Tê vol. 2 (Ả Đi Theo Hầu): full 13-chapter mixed build verified; zero Drama-3 fallbacks across the cast and no silences over 2.5 s.",
+    "2026-12-02: Triệu Linh Tê volumes 3–7: all five full mixed builds verified, with zero Drama-3 fallbacks across the casts and no silences over 2.5 s. The volumes used 100, 142, 137, 142, and 131 performance directions respectively."
   ]
 }
