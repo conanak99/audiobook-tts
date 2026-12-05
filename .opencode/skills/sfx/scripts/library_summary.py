@@ -3,7 +3,7 @@
 
   python3 .opencode/skills/sfx/scripts/library_summary.py                  # counts + one short line per sound
   python3 .opencode/skills/sfx/scripts/library_summary.py --ids            # just ids by category
-  python3 .opencode/skills/sfx/scripts/library_summary.py --category scene --kind loop
+  python3 .opencode/skills/sfx/scripts/library_summary.py --category outdoor --kind loop
   python3 .opencode/skills/sfx/scripts/library_summary.py --search bell    # id or prompt contains "bell"
   python3 .opencode/skills/sfx/scripts/library_summary.py --prompts        # full prompts
   python3 .opencode/skills/sfx/scripts/library_summary.py --problems       # only unrendered, weak or failed-gate takes

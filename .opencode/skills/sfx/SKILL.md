@@ -58,12 +58,26 @@ L291: door-knock-soft at=end clear    # plays alone; L293 waits for it
   ```sh
   python3 .opencode/skills/sfx/scripts/library_summary.py                       # counts + one short line per sound
   python3 .opencode/skills/sfx/scripts/library_summary.py --ids                 # ids only, by category
-  python3 .opencode/skills/sfx/scripts/library_summary.py --category scene --kind loop
+  python3 .opencode/skills/sfx/scripts/library_summary.py --category outdoor --kind loop
   python3 .opencode/skills/sfx/scripts/library_summary.py --search bell         # id or prompt contains the text
   python3 .opencode/skills/sfx/scripts/library_summary.py --problems            # unrendered or weak takes only
   ```
 
-  Categories: `bed`, `undress`, `body`, `props`, `scene`, `combat`, `magic`. Loops always have 3 takes of 10 / 6 / 15 s and one-shots 3 takes of 2 s (3 s for a few), so the overview doesn't repeat lengths; it flags only the exceptions. `python3 -m viettts sfx list` shows the same with full prompts and render state.
+  Categories (one folder each under `references/sfx/`):
+
+  | Category | What |
+  |---|---|
+  | `bed` | creaks, headboards, sheets, sitting or falling onto a bed |
+  | `undress` | zippers, belts, buttons, clothes and towels dropping |
+  | `sex` | skin slaps, wet squelching, fingering, spanking; cum, creampie, squirting, milk, spit, lube |
+  | `touch` | kisses, licks, slurps, sucking, swallowing; caresses, scratching, towel wipes, ear cleaning |
+  | `kink` | collar bells, jade charms, rope, silk cords, handcuffs, vibrators, condoms |
+  | `props` | objects handled: phones, tea and basins, temple bell, gong, fan, coin pouch, brush and scroll, tattoo needle, bowls, ladle, steamer |
+  | `indoor` | room tones (inn, bedroom, hearth, rain on the window, shower, bathhouse), doors, knocks, footsteps and falls indoors, mopping, kitchen work |
+  | `outdoor` | wind (bamboo, cliff, snow), forest, gardens, cicadas, harbor, cart road, crowds, firecrackers |
+  | `fantasy` | swords, melee, monsters; spells, lightning tribulation, qi breakthrough, recording crystal |
+
+  Put a new sound in the closest of these nine; keep the library to at most nine categories. Loops always have 3 takes of 10 / 6 / 15 s and one-shots 3 takes of 2 s (3 s for a few), so the overview doesn't repeat lengths; it flags only the exceptions. `python3 -m viettts sfx list` shows the same with full prompts and render state.
 
 ## 3. Missing sounds
 
@@ -83,7 +97,7 @@ When the cues need sounds the library lacks, go in this order:
    ```sh
    python3 -m viettts sfx add phone-ringtone --category props --kind loop --seconds 10 --takes 3 \
      --prompt "A smartphone ringing with a classic electronic ringtone on a table, no voice."
-   python3 -m viettts sfx add door-slam --category scene --kind oneshot --seconds 2 --takes 1 \
+   python3 -m viettts sfx add door-slam --category indoor --kind oneshot --seconds 2 --takes 1 \
      --prompt "A wooden front door slammed shut hard, a loud bang and a rattle."
    python3 -m viettts sfx generate phone-ringtone door-slam --takes 1
    ```

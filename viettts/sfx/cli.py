@@ -273,7 +273,7 @@ def main(argv=None):
     s.set_defaults(func=cmd_list)
     s = sub.add_parser('add', help='List a new sound (render it with generate)')
     s.add_argument('id', help='lowercase-with-dashes, e.g. zipper-hoodie')
-    s.add_argument('--category', required=True, help='bed, undress, body, props, scene, ... (or a new one)')
+    s.add_argument('--category', required=True, help='bed, undress, sex, touch, kink, props, indoor, outdoor, fantasy')
     s.add_argument('--kind', required=True, choices=lib.KINDS)
     s.add_argument('--seconds', type=float, required=True, help='2 for one-shots, 3 or 5 for loops')
     s.add_argument('--prompt', required=True, help='English description"')

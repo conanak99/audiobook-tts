@@ -71,7 +71,7 @@ def entry_problems(entry: dict[str, Any], existing: dict[str, dict[str, Any]]) -
     elif entry['id'] in existing:
         problems.append(f'id "{entry["id"]}" already exists ({existing[entry["id"]]["category"]})')
     if not ID_RE.match(entry.get('category', '')):
-        problems.append('category must be lowercase words joined by "-" (bed, undress, body, props, scene, ...)')
+        problems.append('category must be lowercase words joined by "-" (bed, undress, sex, touch, kink, props, indoor, outdoor, fantasy)')
     if entry.get('kind') not in KINDS:
         problems.append(f'kind must be one of {", ".join(KINDS)}')
     seconds = entry.get('seconds')
