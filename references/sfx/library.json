@@ -111,6 +111,42 @@
    "takes": 3
   },
   {
+   "id": "bed-frame-break",
+   "category": "bed",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A wooden bed frame snapping and collapsing, a splintering crack and a heavy mattress crashing onto the floor.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "bed/bed-frame-break.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.52,
+     "passed_gate": true
+    },
+    {
+     "file": "bed/bed-frame-break-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": 0.0,
+     "active": 0.7,
+     "passed_gate": true
+    },
+    {
+     "file": "bed/bed-frame-break-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": -1.0,
+     "active": 0.45,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "bed-sit-down",
    "category": "bed",
    "kind": "oneshot",
@@ -367,6 +403,174 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "bronze-door-grind",
+   "category": "fantasy",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A heavy round bronze door rolling open on stone, a deep metallic grinding rumble and a heavy thud.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "fantasy/bronze-door-grind.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": -4.8,
+     "active": 0.99,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "dart-trap-volley",
+   "category": "fantasy",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A hidden wall trap firing a volley of iron darts that bounce off a hard surface, rapid metallic clangs in a stone corridor.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "fantasy/dart-trap-volley.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.68,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "flying-sword-pass",
+   "category": "fantasy",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "An enchanted sword sails past from far to near and away, a thin metallic singing overtone cutting through the wind, no music.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "fantasy/flying-sword-pass.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": -3.4,
+     "active": 0.69,
+     "passed_gate": true
+    },
+    {
+     "file": "fantasy/flying-sword-pass-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -0.5,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "fantasy/flying-sword-pass-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": -2.0,
+     "active": 0.73,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "frost-qi-crackle",
+   "category": "fantasy",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A wave of cold magic freezing the air, sharp crackling ice forming on a teacup, a crystalline hiss.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "fantasy/frost-qi-crackle.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -8.9,
+     "active": 0.63,
+     "passed_gate": true
+    },
+    {
+     "file": "fantasy/frost-qi-crackle-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -3.7,
+     "active": 0.86,
+     "passed_gate": true
+    },
+    {
+     "file": "fantasy/frost-qi-crackle-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -3.6,
+     "active": 0.75,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "golden-light-bloom",
+   "category": "fantasy",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A radiant golden light blooming from a body, a deep warm resonant hum rising into a bright shimmering tone.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "fantasy/golden-light-bloom.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": -0.2,
+     "active": 0.99,
+     "passed_gate": true
+    },
+    {
+     "file": "fantasy/golden-light-bloom-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -3.5,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "fantasy/golden-light-bloom-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": -1.6,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "lightning-aura-crackle",
+   "category": "fantasy",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Static electricity crackling around a person, small sharp blue sparks snapping and fizzing, a faint distant thunder hum.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "fantasy/lightning-aura-crackle.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -0.1,
+     "active": 0.8,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "lightning-strike-crack",
    "category": "fantasy",
    "kind": "oneshot",
@@ -519,6 +723,26 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "qi-seal-shatter",
+   "category": "fantasy",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "An invisible magical binding seal shattering like thin ice, a sharp crystalline crack and a burst of released air.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "fantasy/qi-seal-shatter.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -1.1,
+     "active": 0.61,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "recording-crystal-on",
    "category": "fantasy",
    "kind": "oneshot",
@@ -548,6 +772,138 @@
      "seed": 2,
      "raw_peak_db": -12.9,
      "active": 0.75,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "roof-blown-off",
+   "category": "fantasy",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A powerful burst of energy blasting a tiled roof off a house, roof tiles shattering and scattering, debris raining down.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "fantasy/roof-blown-off.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.87,
+     "passed_gate": true
+    },
+    {
+     "file": "fantasy/roof-blown-off-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": 0.0,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "fantasy/roof-blown-off-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": 0.0,
+     "active": 0.87,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "saber-snap",
+   "category": "fantasy",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A steel saber blade snapping cleanly in half under crushing pressure, a sharp metallic crack and the broken piece clanging on stone.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "fantasy/saber-snap.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.0,
+     "active": 0.48,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "spiritual-pressure-hum",
+   "category": "fantasy",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A heavy oppressive magical pressure filling a room, a deep droning hum and faint rumble, the air vibrating.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "fantasy/spiritual-pressure-hum.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -1.3,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "fantasy/spiritual-pressure-hum-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -0.1,
+     "active": 0.97,
+     "passed_gate": true
+    },
+    {
+     "file": "fantasy/spiritual-pressure-hum-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": 0.0,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "stone-gate-heave",
+   "category": "fantasy",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A massive stone archway torn up from its foundation, grinding stone, cracking pavement and a deep groaning creak.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "fantasy/stone-gate-heave.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": -0.5,
+     "active": 0.99,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "stone-slab-crash",
+   "category": "fantasy",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A huge stone slab crashing down from a cave ceiling, a deep rumbling impact and rubble falling around it.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "fantasy/stone-slab-crash.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.93,
      "passed_gate": true
     }
    ],
@@ -647,6 +1003,42 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "auction-hall-murmur",
+   "category": "indoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A large wooden auction hall full of murmuring people, paper fans fluttering, teacups clinking, soft echo.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "indoor/auction-hall-murmur.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -5.6,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/auction-hall-murmur-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -8.8,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/auction-hall-murmur-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -4.4,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "bath-water-lap",
    "category": "indoor",
    "kind": "loop",
@@ -676,6 +1068,82 @@
      "seed": 2,
      "raw_peak_db": -9.5,
      "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "bead-curtain-part",
+   "category": "indoor",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A doorway curtain of hanging agate and glass beads pushed aside, many beads clattering and swinging against each other.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "indoor/bead-curtain-part.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -5.9,
+     "active": 0.49,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/bead-curtain-part-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -1.0,
+     "active": 0.56,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/bead-curtain-part-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -1.4,
+     "active": 0.61,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "cave-drip-echo",
+   "category": "indoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Water droplets dripping into shallow puddles in a dark stone cave tunnel, sparse echoing drips, eerie and quiet.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "indoor/cave-drip-echo.wav",
+     "seconds": 10.0,
+     "seed": 1,
+     "raw_peak_db": -19.8,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "chest-lids-thud",
+   "category": "indoor",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "Three heavy wooden chest lids flung open one after another upstairs, muffled wooden bangs through a ceiling.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "indoor/chest-lids-thud.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.4,
      "passed_gate": true
     }
    ],
@@ -732,6 +1200,42 @@
      "seed": 0,
      "raw_peak_db": -0.0,
      "active": 0.53,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "door-burst-open",
+   "category": "indoor",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "Heavy double wooden doors kicked or flung open hard, a loud bang as they slam against the walls.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "indoor/door-burst-open.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.39,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/door-burst-open-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": 0.0,
+     "active": 0.76,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/door-burst-open-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -2.1,
+     "active": 0.45,
      "passed_gate": true
     }
    ],
@@ -991,6 +1495,42 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "kettle-coal-simmer",
+   "category": "indoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A copper kettle simmering on a charcoal brazier, soft bubbling water and embers ticking, quiet room.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "indoor/kettle-coal-simmer.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -13.2,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/kettle-coal-simmer-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -25.2,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/kettle-coal-simmer-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -13.4,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "kitchen-wok-sizzle",
    "category": "indoor",
    "kind": "loop",
@@ -1135,6 +1675,42 @@
    "takes": 3
   },
   {
+   "id": "restaurant-busy",
+   "category": "indoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A crowded roast duck restaurant, diners chatting, chopsticks clinking, a cleaver chopping crispy meat in the back.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "indoor/restaurant-busy.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -0.5,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/restaurant-busy-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -0.9,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/restaurant-busy-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": 0.0,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "room-tone-bedroom-night",
    "category": "indoor",
    "kind": "loop",
@@ -1169,6 +1745,46 @@
     }
    ],
    "takes": 3
+  },
+  {
+   "id": "shelf-crash-papers",
+   "category": "indoor",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A wooden shelf collapsing against a wall, porcelain rattling, and hundreds of paper talismans fluttering down.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "indoor/shelf-crash-papers.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.53,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "shelf-rattle-knock",
+   "category": "indoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A tall wooden antique shelf banging against a stone wall in a fast rhythm, porcelain vases rattling on it.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "indoor/shelf-rattle-knock.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.9,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
    "id": "shoji-slide",
@@ -1241,6 +1857,154 @@
     }
    ],
    "takes": 3
+  },
+  {
+   "id": "stone-floor-crack",
+   "category": "indoor",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A heavy foot stamping on a limestone floor tile, the stone cracking sharply in two with a loud snap.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "indoor/stone-floor-crack.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -14.1,
+     "active": 0.09,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/stone-floor-crack-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -2.9,
+     "active": 0.33,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/stone-floor-crack-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -1.4,
+     "active": 0.16,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "table-crack-break",
+   "category": "indoor",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A thick hardwood table cracking and splitting in half under heavy weight, a loud wooden crack and a crash.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "indoor/table-crack-break.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.52,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/table-crack-break-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": 0.0,
+     "active": 0.71,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/table-crack-break-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": -0.0,
+     "active": 0.4,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "table-scrape-creak",
+   "category": "indoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A heavy hardwood table scraping and creaking on a carpeted floor in a fast steady rhythm as it is pushed again and again.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "indoor/table-scrape-creak.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -4.4,
+     "active": 0.82,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "theatre-crowd-laugh",
+   "category": "indoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A theatre audience in a wooden playhouse laughing, heckling and banging cups on tables, lively.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "indoor/theatre-crowd-laugh.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/theatre-crowd-laugh-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -2.0,
+     "active": 0.97,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/theatre-crowd-laugh-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": 0.0,
+     "active": 0.97,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "tunnel-water-steps",
+   "category": "indoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Footsteps in a narrow stone drainage tunnel, feet splashing in shallow water, close echo.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "indoor/tunnel-water-steps.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -6.8,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
    "id": "water-splash-fall",
@@ -1675,6 +2439,98 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "blizzard-howl",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A howling blizzard against a wooden inn, strong gusts and snow hissing on shutters, heard from inside.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "outdoor/blizzard-howl.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -2.3,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/blizzard-howl-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -0.2,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/blizzard-howl-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -1.6,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "canal-boat-night",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A wooden boat gliding on a calm canal at night, oars dipping and creaking softly, water lapping the hull.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/canal-boat-night.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -16.9,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "cart-heavy-strain",
+   "category": "outdoor",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A heavy iron-bound wagon rolling hard and being stopped dead, wheels grinding, axle groaning, wood creaking.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "outdoor/cart-heavy-strain.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": -4.5,
+     "active": 0.95,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/cart-heavy-strain-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -0.7,
+     "active": 0.98,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/cart-heavy-strain-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": -4.6,
+     "active": 0.94,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "cart-wheels-road",
    "category": "outdoor",
    "kind": "loop",
@@ -1855,6 +2711,26 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "firework-barrel-boom",
+   "category": "outdoor",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A huge firework barrel exploding at night, a deep thunderous boom echoing off mountain slopes.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/firework-barrel-boom.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.99,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "footsteps-snow-crunch",
    "category": "outdoor",
    "kind": "loop",
@@ -1927,6 +2803,66 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "forge-anvil-yard",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A blacksmith forge in a mountain fortress, hammers ringing on anvils, bellows huffing, distant shouts.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/forge-anvil-yard.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -0.0,
+     "active": 0.94,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "goat-bleat",
+   "category": "outdoor",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A mountain goat bleating loudly once, close by in a snowy courtyard.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/goat-bleat.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.82,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "guards-armor-march",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Guards in lacquered armor marching past on a stone corridor, boots stamping and armor plates clacking.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/guards-armor-march.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -5.6,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "harbor-seagulls-waves",
    "category": "outdoor",
    "kind": "loop",
@@ -1956,6 +2892,138 @@
      "seed": 2,
      "raw_peak_db": -11.3,
      "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "heavy-rain-courtyard",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Heavy rain pouring down on a large stone palace courtyard at night, water splashing in puddles and running off tiled roofs.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/heavy-rain-courtyard.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -0.1,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "heavy-stride-carry",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Very heavy slow footsteps of a strong man carrying a huge stone load, ground thudding and gravel crunching.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "outdoor/heavy-stride-carry.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -0.4,
+     "active": 0.53,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/heavy-stride-carry-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -0.3,
+     "active": 0.49,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/heavy-stride-carry-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": 0.0,
+     "active": 0.53,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "horse-snort",
+   "category": "outdoor",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A horse snorting and blowing through its nostrils once, close by, harness jingling softly.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/horse-snort.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -10.4,
+     "active": 0.95,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "horses-escort-walk",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Several horses walking slowly on a stone road, hooves clopping, harness and lacquered armor jingling softly.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "outdoor/horses-escort-walk.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -6.3,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/horses-escort-walk-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -9.8,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/horses-escort-walk-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -1.8,
+     "active": 0.98,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "iron-wagon-downhill",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A heavy iron-bound wagon rolling fast down an icy cobblestone slope, iron wheels screeching and grinding, slush spraying.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/iron-wagon-downhill.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -3.2,
+     "active": 0.99,
      "passed_gate": true
     }
    ],
@@ -1999,6 +3067,26 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "mule-caravan-snow",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A mule caravan on a snowy mountain road, harness bells jingling, hooves crunching in snow, wooden carts creaking.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/mule-caravan-snow.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -2.0,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "night-garden-crickets",
    "category": "outdoor",
    "kind": "loop",
@@ -2020,6 +3108,158 @@
      "seed": 2,
      "raw_peak_db": -28.5,
      "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "night-market-street",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A busy Chinese night market street, vendors calling, frying oil sizzling, crowd chatter, paper lanterns.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "outdoor/night-market-street.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -0.5,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/night-market-street-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -2.1,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/night-market-street-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": 0.0,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "pigeon-wings-land",
+   "category": "outdoor",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A carrier pigeon fluttering its wings and landing on a wooden railing, a quick flurry of feathers.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/pigeon-wings-land.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -2.7,
+     "active": 0.95,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "river-bank-lap",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Gentle river water lapping against a muddy bank beside a moored wooden ferry boat, reeds rustling, calm afternoon.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/river-bank-lap.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -20.1,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "rockslide-rumble",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A mountain rockslide, boulders and snow tumbling down a steep slope, a deep continuous rumbling roar.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "outdoor/rockslide-rumble.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -3.8,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/rockslide-rumble-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -0.0,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/rockslide-rumble-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -1.4,
+     "active": 0.98,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "rope-bridge-creak",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A rope and plank bridge swaying and creaking under running feet high over a chasm, ropes straining, planks knocking.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/rope-bridge-creak.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -9.3,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "rope-snap",
+   "category": "outdoor",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A thick hemp rope cut and snapping under tension, a sharp whip crack and planks falling away.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/rope-snap.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -2.5,
+     "active": 0.16,
      "passed_gate": true
     }
    ],
@@ -2099,6 +3339,102 @@
    "takes": 3
   },
   {
+   "id": "stones-drop-unison",
+   "category": "outdoor",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "Forty heavy granite blocks dropped onto a dirt training yard at the same moment, one huge deep thud with dust and a short rumble.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/stones-drop-unison.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.31,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "training-yard-stomp",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Dozens of martial artists stamping in unison on a dirt training yard, heavy rhythmic thuds and stones set down.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/training-yard-stomp.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -0.2,
+     "active": 0.9,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "underground-market-cave",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "An underground night market inside a huge cave, low murmuring voices, water dripping from stalactites, distant echoing footsteps.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "outdoor/underground-market-cave.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -13.1,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/underground-market-cave-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -13.1,
+     "active": 1.0,
+     "passed_gate": true
+    },
+    {
+     "file": "outdoor/underground-market-cave-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -7.9,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "underground-river",
+   "category": "outdoor",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A dark underground river flowing steadily through a cave, rushing water echoing off wet rock walls.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/underground-river.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -3.8,
+     "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "veranda-evening-cicadas",
    "category": "outdoor",
    "kind": "loop",
@@ -2135,6 +3471,102 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "wagon-overturn-crash",
+   "category": "outdoor",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A heavy iron wagon tipped onto its side, a twisting metal shriek and a huge crash into deep snow, wooden barrels tumbling.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "outdoor/wagon-overturn-crash.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": -0.5,
+     "active": 0.96,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "abacus-clicking",
+   "category": "props",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A wooden abacus on a counter, beads flicked rapidly and loudly, a dense stream of sharp wooden clacks, close up.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/abacus-clicking.wav",
+     "seconds": 10.0,
+     "seed": 1,
+     "raw_peak_db": -0.0,
+     "active": 0.96,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "abacus-drop-clatter",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A wooden abacus slipping from a hand and clattering down stone steps, beads rattling like spilled dry beans.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/abacus-drop-clatter.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.1,
+     "active": 0.52,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "auction-gavel",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A wooden auction gavel struck once firmly on a sound block, a sharp hard knock echoing in a large hall.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/auction-gavel.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.12,
+     "passed_gate": true
+    },
+    {
+     "file": "props/auction-gavel-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": 0.0,
+     "active": 0.2,
+     "passed_gate": true
+    },
+    {
+     "file": "props/auction-gavel-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": 0.0,
+     "active": 0.1,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "basin-towel-wring",
    "category": "props",
    "kind": "oneshot",
@@ -2164,6 +3596,86 @@
      "seed": 2,
      "raw_peak_db": -12.2,
      "active": 0.33,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "bell-clapper-ring",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A dull silver bronze bell clapper rod humming with a clear ringing tone, then dropping and rolling on wooden planks with one soft ring.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/bell-clapper-ring.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.0,
+     "active": 0.52,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "bottle-cork-pop",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A small wooden cork pulled from a porcelain bottle, a soft hollow pop, close up.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/bottle-cork-pop.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -22.0,
+     "active": 0.18,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "brass-lock-click",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A small old brass lock on a wooden box clicking open with one crisp clean snap, close up.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/brass-lock-click.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.5,
+     "active": 0.06,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "bronze-hum-faint",
+   "category": "props",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A bronze bell clapper lying on a wooden floor humming faintly by itself, a soft low metallic drone.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/bronze-hum-faint.wav",
+     "seconds": 10.0,
+     "seed": 2,
+     "raw_peak_db": -8.4,
+     "active": 0.98,
      "passed_gate": true
     }
    ],
@@ -2243,6 +3755,26 @@
    "takes": 3
   },
   {
+   "id": "chain-hook-whoosh",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A heavy iron cargo hook on a chain swinging past very fast, a rushing whoosh and a rattling chain.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/chain-hook-whoosh.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -2.1,
+     "active": 0.67,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "chopsticks-bowl-clink",
    "category": "props",
    "kind": "oneshot",
@@ -2308,6 +3840,82 @@
      "seed": 2,
      "raw_peak_db": -0.3,
      "active": 0.65,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "coin-spill-table",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A pouch of spirit stones and coins poured onto a wooden table, clattering and rolling.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/coin-spill-table.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.1,
+     "active": 0.53,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "cup-ice-crack",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A porcelain teacup cracking from sudden cold, a sharp tiny crack and a faint tinkle.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/cup-ice-crack.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.1,
+     "active": 0.26,
+     "passed_gate": true
+    },
+    {
+     "file": "props/cup-ice-crack-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -0.0,
+     "active": 0.29,
+     "passed_gate": true
+    },
+    {
+     "file": "props/cup-ice-crack-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -0.0,
+     "active": 0.19,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "cups-tray-crash",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A wooden tray of porcelain wine cups dropped on a stone floor, cups shattering and clattering.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/cups-tray-crash.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.5,
      "passed_gate": true
     }
    ],
@@ -2387,6 +3995,82 @@
    "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
+   "id": "guzheng-pluck",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "A single string of a Chinese guzheng zither plucked softly, a warm resonant twang that slowly fades, quiet room.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/guzheng-pluck.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": -0.9,
+     "active": 0.23,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "guzheng-slow-melody",
+   "category": "props",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A Chinese guzheng zither played slowly and a little clumsily, a simple plucked melody, slightly out of tune, quiet room.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/guzheng-slow-melody.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -1.3,
+     "active": 0.63,
+     "passed_gate": true
+    },
+    {
+     "file": "props/guzheng-slow-melody-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -6.7,
+     "active": 0.5,
+     "passed_gate": true
+    },
+    {
+     "file": "props/guzheng-slow-melody-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -3.4,
+     "active": 0.83,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "incense-ember-hiss",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A tiny glowing incense ember dropping into a bronze censer of ash, a very soft short sizzle in a quiet room.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/incense-ember-hiss.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.1,
+     "active": 0.25,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "ink-brush-writing",
    "category": "props",
    "kind": "loop",
@@ -2416,6 +4100,114 @@
      "seed": 5,
      "raw_peak_db": -28.0,
      "active": 0.93,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "jade-bangles-clink",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "Several jade bangles clinking together on a slender wrist, light bright stone-on-stone chimes, close up, quiet room.",
+   "takes": 5,
+   "rendered": [
+    {
+     "file": "props/jade-bangles-clink.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.1,
+     "active": 0.49,
+     "passed_gate": true
+    },
+    {
+     "file": "props/jade-bangles-clink-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -0.4,
+     "active": 0.82,
+     "passed_gate": true
+    },
+    {
+     "file": "props/jade-bangles-clink-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -0.3,
+     "active": 0.85,
+     "passed_gate": true
+    },
+    {
+     "file": "props/jade-bangles-clink-4.wav",
+     "seconds": 2.0,
+     "seed": 3,
+     "raw_peak_db": -18.4,
+     "active": 0.48,
+     "passed_gate": true
+    },
+    {
+     "file": "props/jade-bangles-clink-5.wav",
+     "seconds": 2.5,
+     "seed": 4,
+     "raw_peak_db": -5.8,
+     "active": 0.7,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "jade-bangles-rhythm",
+   "category": "props",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "Jade bangles on a woman's wrist clinking rhythmically with every movement, small bright stone chimes, close up.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/jade-bangles-rhythm.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -12.1,
+     "active": 0.36,
+     "passed_gate": true
+    },
+    {
+     "file": "props/jade-bangles-rhythm-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -14.7,
+     "active": 0.75,
+     "passed_gate": true
+    },
+    {
+     "file": "props/jade-bangles-rhythm-3.wav",
+     "seconds": 15.0,
+     "seed": 3,
+     "raw_peak_db": -10.6,
+     "active": 0.53,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "jade-bangles-shatter",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "Several jade bangles smashing against a wooden floor at once, bright cracking jade and shards scattering across the boards.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/jade-bangles-shatter.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.7,
      "passed_gate": true
     }
    ],
@@ -2495,6 +4287,62 @@
    "takes": 3
   },
   {
+   "id": "millstone-crack",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A heavy stone millstone gripped hard and cracking, a deep grinding crunch and a small chip of stone dropping on dirt.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/millstone-crack.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.1,
+     "active": 0.45,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "opera-wood-clapper",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A pair of hardwood opera clappers strike together twice backstage, two dry close wooden cracks with a short hall reflection.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/opera-wood-clapper.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.25,
+     "passed_gate": true
+    },
+    {
+     "file": "props/opera-wood-clapper-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": 0.0,
+     "active": 0.29,
+     "passed_gate": true
+    },
+    {
+     "file": "props/opera-wood-clapper-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": 0.0,
+     "active": 0.22,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
    "id": "paper-scroll-rustle",
    "category": "props",
    "kind": "oneshot",
@@ -2524,6 +4372,42 @@
      "seed": 2,
      "raw_peak_db": -11.0,
      "active": 0.55,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "petition-tower-drum",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 3.0,
+   "prompt": "Three deliberate mallet strikes on a large hide drum atop a stone gate tower, deep resonant thumps trailing into an open square.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/petition-tower-drum.wav",
+     "seconds": 3.0,
+     "seed": 0,
+     "raw_peak_db": -0.0,
+     "active": 0.45,
+     "passed_gate": true
+    },
+    {
+     "file": "props/petition-tower-drum-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": 0.0,
+     "active": 0.69,
+     "passed_gate": true
+    },
+    {
+     "file": "props/petition-tower-drum-3.wav",
+     "seconds": 4.5,
+     "seed": 2,
+     "raw_peak_db": -0.0,
+     "active": 1.0,
      "passed_gate": true
     }
    ],
@@ -2601,6 +4485,154 @@
     }
    ],
    "takes": 3
+  },
+  {
+   "id": "pipe-ember-draw",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "Close-up crackling of burning tobacco in a small brass pipe bowl as someone draws on it hard, small pops and a sizzling hiss.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/pipe-ember-draw.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -5.8,
+     "active": 0.25,
+     "passed_gate": true
+    },
+    {
+     "file": "props/pipe-ember-draw-2.wav",
+     "seconds": 2.0,
+     "seed": 2,
+     "raw_peak_db": -15.5,
+     "active": 0.43,
+     "passed_gate": true
+    },
+    {
+     "file": "props/pipe-ember-draw-3.wav",
+     "seconds": 3.0,
+     "seed": 3,
+     "raw_peak_db": -22.4,
+     "active": 0.2,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "pipe-tap-dish",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A thin brass tobacco pipe tapped twice against a porcelain dish, crisp light metal-on-ceramic taps, close up.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/pipe-tap-dish.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.26,
+     "passed_gate": true
+    },
+    {
+     "file": "props/pipe-tap-dish-2.wav",
+     "seconds": 2.0,
+     "seed": 1,
+     "raw_peak_db": -0.0,
+     "active": 0.39,
+     "passed_gate": true
+    },
+    {
+     "file": "props/pipe-tap-dish-3.wav",
+     "seconds": 3.0,
+     "seed": 2,
+     "raw_peak_db": -0.0,
+     "active": 0.15,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "porcelain-drop-shatter",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A porcelain bowl dropped on a wooden floor and shattering, heard from a floor below.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/porcelain-drop-shatter.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": 0.0,
+     "active": 0.51,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "scissors-cloth-cut",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "Bronze scissors cutting through a thick cotton shirt in three quick snips, close up.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/scissors-cloth-cut.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -10.3,
+     "active": 0.12,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "sedan-chair-creak",
+   "category": "props",
+   "kind": "loop",
+   "seconds": 10.0,
+   "prompt": "A wooden sedan chair carried on bamboo poles, poles flexing and the chair creaking rhythmically with each step.",
+   "takes": 3,
+   "rendered": [
+    {
+     "file": "props/sedan-chair-creak.wav",
+     "seconds": 10.0,
+     "seed": 0,
+     "raw_peak_db": -5.2,
+     "active": 0.67,
+     "passed_gate": true
+    },
+    {
+     "file": "props/sedan-chair-creak-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -2.1,
+     "active": 0.68,
+     "passed_gate": true
+    },
+    {
+     "file": "props/sedan-chair-creak-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -10.8,
+     "active": 0.96,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
    "id": "steamer-lid-hiss",
@@ -2812,6 +4844,46 @@
      "seed": 2,
      "raw_peak_db": -3.4,
      "active": 1.0,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "wood-armrest-snap",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A carved rosewood chair armrest cracking under a gripping hand, a short dry wooden snap and a splinter dropping on the floor.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/wood-armrest-snap.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.0,
+     "active": 0.17,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
+  },
+  {
+   "id": "wooden-box-lid-shut",
+   "category": "props",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A lacquered wooden instrument case lid shut firmly, a hollow wooden clap.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "props/wooden-box-lid-shut.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -0.0,
+     "active": 0.17,
      "passed_gate": true
     }
    ],
@@ -3969,6 +6041,26 @@
     }
    ],
    "takes": 3
+  },
+  {
+   "id": "cloth-rip",
+   "category": "undress",
+   "kind": "oneshot",
+   "seconds": 2.0,
+   "prompt": "A thin silk robe ripped open from collar to hem in one long tearing sound, close up.",
+   "takes": 1,
+   "rendered": [
+    {
+     "file": "undress/cloth-rip.wav",
+     "seconds": 2.0,
+     "seed": 0,
+     "raw_peak_db": -21.7,
+     "active": 0.61,
+     "passed_gate": true
+    }
+   ],
+   "steps": 50,
+   "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d"
   },
   {
    "id": "clothes-drop-floor",
