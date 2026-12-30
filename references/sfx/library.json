@@ -1772,7 +1772,7 @@
    "kind": "loop",
    "seconds": 10.0,
    "prompt": "A tall wooden antique shelf banging against a stone wall in a fast rhythm, porcelain vases rattling on it.",
-   "takes": 1,
+   "takes": 3,
    "rendered": [
     {
      "file": "indoor/shelf-rattle-knock.wav",
@@ -1780,6 +1780,22 @@
      "seed": 0,
      "raw_peak_db": 0.0,
      "active": 0.9,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/shelf-rattle-knock-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -1.4,
+     "active": 0.92,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/shelf-rattle-knock-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -0.6,
+     "active": 0.92,
      "passed_gate": true
     }
    ],
@@ -1936,7 +1952,7 @@
    "kind": "loop",
    "seconds": 10.0,
    "prompt": "A heavy hardwood table scraping and creaking on a carpeted floor in a fast steady rhythm as it is pushed again and again.",
-   "takes": 1,
+   "takes": 3,
    "rendered": [
     {
      "file": "indoor/table-scrape-creak.wav",
@@ -1944,6 +1960,22 @@
      "seed": 0,
      "raw_peak_db": -4.4,
      "active": 0.82,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/table-scrape-creak-2.wav",
+     "seconds": 6.0,
+     "seed": 1,
+     "raw_peak_db": -1.6,
+     "active": 0.83,
+     "passed_gate": true
+    },
+    {
+     "file": "indoor/table-scrape-creak-3.wav",
+     "seconds": 15.0,
+     "seed": 2,
+     "raw_peak_db": -6.7,
+     "active": 0.63,
      "passed_gate": true
     }
    ],
